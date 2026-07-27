@@ -1,1 +1,1 @@
-google.com
+const google = "hello"
